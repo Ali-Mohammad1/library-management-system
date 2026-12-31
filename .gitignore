@@ -1,0 +1,29 @@
+# Databases: they hold password hashes and library data
+*.db
+*.sqlite3
+*.db-journal
+test.py
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Test cache
+.pytest_cache/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
